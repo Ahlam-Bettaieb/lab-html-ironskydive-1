@@ -1,0 +1,57 @@
+
+body {
+  margin: 0;
+  padding: 0;
+}
+/*@import url('https://fonts.googleapis.com/css?family=Roboto+Condensed:700|Roboto:100,300,700');
+/* CSS multiselector example */
+nav {
+    /*width: 100vw;  100% of the viewport width 
+    height: 50px;*/
+    display: flex;
+    flex-direction: column ;
+    align-items: center;    
+   /* justify-content: space-around;
+    margin-left: 60px;
+    margin-right: 60px;*/
+}
+
+h1 {
+   font-size: 9em;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+  text-transform: uppercase;
+}
+
+h2 {
+    font-size: 5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-transform: uppercase;
+    line-height: 4em;
+}
+
+h3 {
+    font-size: 4.2em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1em;
+}
+
+h4 {
+    font-size: 1.5em;
+    letter-spacing: 0.4px;
+    line-height: 1em;
+}
+
+h5 {
+    font-size: 1.5em;
+    line-height: 1em;
+}
+
+/*h6 {
+  /*  define font-family here  */
+ /* font-family: 'Roboto', sans-serif;
